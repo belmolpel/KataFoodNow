@@ -25,7 +25,7 @@ import { FormsModule } from '@angular/forms';
 export class HomePage{
 
   constructor(private menuService: MenuService) {
-  this.carregarRestaurants()
+  this.loadRestaurants()
   }
 
   searchQuery = '';
@@ -33,7 +33,7 @@ export class HomePage{
   results: Restaurant[]=[];
   restaurants: Restaurant[] = [];
 
-carregarRestaurants(): void {
+loadRestaurants(): void {
 this.restaurants = this.menuService.getRestaurants();
 }
 
