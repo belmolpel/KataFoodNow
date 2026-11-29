@@ -44,6 +44,11 @@
     <h2>Total de restaurants: {{restaurants.length}}</h2>
   }
 
+  <ion-label>Modo oscuro</ion-label>
+  <ion-toggle
+    [checked]="themeService.isDarkMode()"
+    (ionChange)="onToggleChange($event)">
+  </ion-toggle>
 
 
 </ion-content>

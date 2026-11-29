@@ -1,8 +1,9 @@
 import { Component } from '@angular/core';
-import { IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearchbar, IonLabel } from '@ionic/angular';
+import { IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearchbar, IonLabel, IonToggle } from '@ionic/angular';
 import { MenuService } from '../../services/menu.service';
 import { Restaurant } from '../../models/restaurant.model';
 import { FormsModule } from '@angular/forms';
+import { ThemeService } from '../../services/theme.service';
 
 // KATA · Dimecres 25/11 (consulta la fitxa de la sessió)
 //
@@ -18,13 +19,13 @@ import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-home',
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearchbar, FormsModule, IonLabel],
+  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearchbar, FormsModule, IonLabel, IonToggle],
   templateUrl: './home.page.html',
   styleUrl: './home.page.scss',
 })
 export class HomePage{
 
-  constructor(private menuService: MenuService) {
+  constructor(private menuService: MenuService, private readonly themeService:ThemeService) {
   this.loadRestaurants()
   }
 
@@ -48,6 +49,11 @@ handleInput(event: Event) {
   this.results = this.restaurants.filter((d) => d.name.toLowerCase().includes(this.searchQuery));
 
 
+}
+
+
+  onToggleChange(event: CustomEvent): void {
+    this.themeService.setDarkMode(Boolean(event.detail.checked));
   }
 
 
