@@ -82,3 +82,19 @@
   // --fn-space-3: 16px;
 }
 
+
+
+/**************
+***Dark mode***
+**************/
+
+.ion-palette-dark {
+  --ion-background-color: #121212;
+  --ion-background-color-rgb: 18, 18, 18;
+
+  --ion-text-color: #f4f4f6;
+  --ion-text-color-rgb: 244, 244, 246;
+
+  --ion-card-background: #1c1d24;
+  --ion-item-background: #181920;
+}
