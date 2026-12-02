@@ -8,46 +8,82 @@
 
 
 <ion-content class="ion-padding">
+
+  <p> <ion-icon name="location-outline"></ion-icon> Lliurar a Carrer Major, 12 · Carlet</p>
+
+  <h1>Què et va de gust?</h1>
   <ion-searchbar [debounce]="1000" (ionInput)="handleInput($event)"></ion-searchbar>
-  <h1>Restaurants a prop</h1>
+  
+
+  @for (restaurant of restaurants; track $index) {
+    <ion-chip [outline]="true">{{ restaurant.cuisine }}</ion-chip>
+  }
+
+  <div class="toggles">
+  <ion-label>Només oberts</ion-label>
+    <ion-toggle (ionChange)="onlyOpen()">
+  </ion-toggle>
+  </div>
+
+  <h2>Restaurants a prop</h2>
+  <p>Total de restaurants: {{restaurants.length}}</p>
 
   @if(searchQuery.length !== 0){
 
 
-    @if(results.length !== 0){
-      <ion-list>
-        @for (result of results; track result) {
-          <ion-item>
-            <ion-label>{{ result.name }}</ion-label>
-          </ion-item>
-        }
-      </ion-list>
-    }@else {
-      <p>No hi han restaurants amb aquest nom</p>
+  @if(results.length !== 0){
+  <ion-list>
+    @for (result of results; track result) {
+    <ion-item>
+      <ion-label>{{ result.name }}</ion-label>
+    </ion-item>
     }
+  </ion-list>
+  }@else {
+  <p>No hi han restaurants amb aquest nom</p>
+  }
 
-    <h2>Total de restaurants: {{results.length}}</h2>
+  <h2>Total de restaurants: {{results.length}}</h2>
 
   }@else {
 
-    @if(restaurants.length !== 0){
-      <ion-list>
-        @for (restaurant of restaurants; track $index ) {
-          <ion-item>Name: {{ restaurant.name }} - Cuisine: {{ restaurant.cuisine }} - Rating: {{ restaurant.rating }} - Delivery time: {{ restaurant.deliveryTime }} - Delivery fee: {{ restaurant.deliveryFee }}</ion-item>
+  @if(restaurants.length !== 0){
+    <ion-grid>
+      <ion-row>
+        @for (restaurant of restaurants; track $index) {
+          <ion-col size="12" sizeMd="6">
+            <ion-card class="restaurant-card">
+              <img alt="Restaurant" src="{{ restaurant.image }}" />
+
+              <ion-card-header>
+                <ion-card-title>{{ restaurant.name }}</ion-card-title>
+                <ion-card-subtitle>{{ restaurant.cuisine }}</ion-card-subtitle>
+              </ion-card-header>
+
+              <ion-card-content>
+                <ion-icon name="star-outline"></ion-icon>
+                {{ restaurant.rating }}
+
+                <ion-icon name="time-outline"></ion-icon>
+                {{ restaurant.deliveryTime }}
+
+                <ion-icon name="bicycle-outline"></ion-icon>
+                {{ restaurant.deliveryFee }}
+              </ion-card-content>
+            </ion-card>
+          </ion-col>
         }
-      </ion-list>
+      </ion-row>
+    </ion-grid>
+  }@else {
+  <p>No hi han restaurants</p>
+  }
 
-    }@else {
-      <p>No hi han restaurants</p>
-    }
-
-    <h2>Total de restaurants: {{restaurants.length}}</h2>
+  
   }
 
   <ion-label>Modo oscuro</ion-label>
-  <ion-toggle
-    [checked]="themeService.isDarkMode()"
-    (ionChange)="onToggleChange($event)">
+  <ion-toggle [checked]="themeService.isDarkMode()" (ionChange)="onToggleChange($event)">
   </ion-toggle>
 
 

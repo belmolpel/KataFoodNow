@@ -1,9 +1,11 @@
 import { Component } from '@angular/core';
-import { IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearchbar, IonLabel, IonToggle } from '@ionic/angular';
+import { IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearchbar, IonLabel, IonToggle, IonCardHeader, IonCardTitle, IonCardContent, IonCard, IonCardSubtitle, IonIcon, IonChip, IonGrid, IonRow, IonCol } from '@ionic/angular';
 import { MenuService } from '../../services/menu.service';
 import { Restaurant } from '../../models/restaurant.model';
 import { FormsModule } from '@angular/forms';
 import { ThemeService } from '../../services/theme.service';
+import { bicycleOutline, locateOutline, locationOutline, starOutline, timeOutline } from 'ionicons/icons';
+import { addIcons } from 'ionicons';
 
 // KATA · Dimecres 25/11 (consulta la fitxa de la sessió)
 //
@@ -19,13 +21,17 @@ import { ThemeService } from '../../services/theme.service';
 
 @Component({
   selector: 'app-home',
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearchbar, FormsModule, IonLabel, IonToggle],
+  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearchbar, FormsModule, IonLabel, IonToggle, IonCardHeader, IonCardTitle, IonCardContent, IonCard, IonCardSubtitle, IonIcon, IonChip, IonGrid, IonRow, IonCol],
   templateUrl: './home.page.html',
   styleUrl: './home.page.scss',
 })
 export class HomePage{
 
   constructor(private menuService: MenuService, private readonly themeService:ThemeService) {
+
+  addIcons({starOutline, timeOutline, bicycleOutline,locationOutline})
+  
+
   this.loadRestaurants()
   }
 
@@ -56,5 +62,10 @@ handleInput(event: Event) {
     this.themeService.setDarkMode(Boolean(event.detail.checked));
   }
 
+
+  onlyOpen(){
+    this.restaurants = this.restaurants.filter( (r)=> r.isOpen === true );
+    console.log(this.restaurants)
+  }
 
 }
