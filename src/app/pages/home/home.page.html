@@ -52,7 +52,7 @@
       <ion-row>
         @for (restaurant of restaurants; track $index) {
           <ion-col size="12" sizeMd="6">
-            <ion-card class="restaurant-card">
+            <ion-card button class="restaurant-card" (click)="viewRestaurant(restaurant.id)">
               <img alt="Restaurant" src="{{ restaurant.image }}" />
 
               <ion-card-header>

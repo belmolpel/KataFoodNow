@@ -6,6 +6,7 @@ import { FormsModule } from '@angular/forms';
 import { ThemeService } from '../../services/theme.service';
 import { bicycleOutline, locateOutline, locationOutline, starOutline, timeOutline } from 'ionicons/icons';
 import { addIcons } from 'ionicons';
+import { Router } from '@angular/router';
 
 // KATA · Dimecres 25/11 (consulta la fitxa de la sessió)
 //
@@ -27,7 +28,7 @@ import { addIcons } from 'ionicons';
 })
 export class HomePage{
 
-  constructor(private menuService: MenuService, private readonly themeService:ThemeService) {
+  constructor(private menuService: MenuService, private readonly themeService:ThemeService,private router: Router) {
 
   addIcons({starOutline, timeOutline, bicycleOutline,locationOutline})
   
@@ -66,6 +67,11 @@ handleInput(event: Event) {
   onlyOpen(){
     this.restaurants = this.restaurants.filter( (r)=> r.isOpen === true );
     console.log(this.restaurants)
+  }
+
+  viewRestaurant(restaurantd: number): void {
+    this.router.navigate(['/restaurant', restaurantd], {
+    });
   }
 
 }
