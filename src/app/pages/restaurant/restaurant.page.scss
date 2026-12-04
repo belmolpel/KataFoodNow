@@ -1,0 +1,28 @@
+ion-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+ion-content{
+    --background: var(--ion-color-light);
+}
+
+ion-list{
+    background: var(--ion-color-light);
+}
+
+ion-item{
+    --background: var(--ion-color-light);
+}
+
+ion-item span{
+    background-color: var(--ion-color-secondary);
+    color: var(--ion-color-secondary-contrast);
+    border-radius: 3px;
+    padding: 1%;
+}
+
+
+
+

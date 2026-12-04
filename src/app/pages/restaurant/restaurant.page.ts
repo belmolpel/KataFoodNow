@@ -1,11 +1,14 @@
 import { Component } from '@angular/core';
-import { IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton } from '@ionic/angular';
+import { IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg } from '@ionic/angular';
 import { MenuService } from '../../services/menu.service';
 import { Restaurant } from '../../models/restaurant.model';
 import { ActivatedRoute } from '@angular/router';
+import { Dish } from '../../models/dish.model';
+import { addIcons } from 'ionicons';
+import { addOutline, starOutline, timeOutline } from 'ionicons/icons';
 
 @Component({
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton],
+  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg],
   selector: 'app-restaurant',
   styleUrl: './restaurant.page.scss',
   templateUrl: './restaurant.page.html',
@@ -13,9 +16,11 @@ import { ActivatedRoute } from '@angular/router';
 export class RestaurantPage {
 
   constructor(private menuService: MenuService ,private route: ActivatedRoute){
+    addIcons({addOutline,starOutline,timeOutline});
   }
 
   restaurant: Restaurant = {} as Restaurant;
+  dishes: Dish[] = [];
 
   selectedRestaurantId:number = 0;
 
@@ -23,7 +28,8 @@ export class RestaurantPage {
     // Obtenció del paràmetre d'URL :id
     this.selectedRestaurantId =  parseInt(this.route.snapshot.paramMap.get('id')!);
 
-    this.restaurant = this.menuService.getRestaurant(1) as Restaurant;
+    this.restaurant = this.menuService.getRestaurant(this.selectedRestaurantId) as Restaurant;
+    this.dishes = this.menuService.getDishes(this.selectedRestaurantId);
   }
 
 }
