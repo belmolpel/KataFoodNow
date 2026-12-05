@@ -7,87 +7,85 @@
 
 :root {
   // Colors de marca (provisionals)
+  --ion-color-primary: #277da1;
+  --ion-color-primary-rgb: 39, 125, 161;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #226e8e;
+  --ion-color-primary-tint: #3d8aaa;
 
-	--ion-color-primary: #3d405b;
-	--ion-color-primary-rgb: 61,64,91;
-	--ion-color-primary-contrast: #ffffff;
-	--ion-color-primary-contrast-rgb: 255,255,255;
-	--ion-color-primary-shade: #363850;
-	--ion-color-primary-tint: #50536b;
+  --ion-color-secondary: #90be6d;
+  --ion-color-secondary-rgb: 144, 190, 109;
+  --ion-color-secondary-contrast: #000000;
+  --ion-color-secondary-contrast-rgb: 0, 0, 0;
+  --ion-color-secondary-shade: #7fa760;
+  --ion-color-secondary-tint: #9bc57c;
 
-	--ion-color-secondary: #81b29a;
-	--ion-color-secondary-rgb: 129,178,154;
-	--ion-color-secondary-contrast: #000000;
-	--ion-color-secondary-contrast-rgb: 0,0,0;
-	--ion-color-secondary-shade: #729d88;
-	--ion-color-secondary-tint: #8ebaa4;
+  --ion-color-tertiary: #fee440;
+  --ion-color-tertiary-rgb: 254, 228, 64;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-contrast-rgb: 0, 0, 0;
+  --ion-color-tertiary-shade: #e0c938;
+  --ion-color-tertiary-tint: #fee753;
 
-	--ion-color-tertiary: #e07a5f;
-	--ion-color-tertiary-rgb: 224,122,95;
-	--ion-color-tertiary-contrast: #000000;
-	--ion-color-tertiary-contrast-rgb: 0,0,0;
-	--ion-color-tertiary-shade: #c56b54;
-	--ion-color-tertiary-tint: #e3876f;
+  --ion-color-success: #2dd55b;
+  --ion-color-success-rgb: 45, 213, 91;
+  --ion-color-success-contrast: #000000;
+  --ion-color-success-contrast-rgb: 0, 0, 0;
+  --ion-color-success-shade: #28bb50;
+  --ion-color-success-tint: #42d96b;
 
-	--ion-color-success: #2dd55b;
-	--ion-color-success-rgb: 45,213,91;
-	--ion-color-success-contrast: #000000;
-	--ion-color-success-contrast-rgb: 0,0,0;
-	--ion-color-success-shade: #28bb50;
-	--ion-color-success-tint: #42d96b;
+  --ion-color-warning: #ffc409;
+  --ion-color-warning-rgb: 255, 196, 9;
+  --ion-color-warning-contrast: #000000;
+  --ion-color-warning-contrast-rgb: 0, 0, 0;
+  --ion-color-warning-shade: #e0ac08;
+  --ion-color-warning-tint: #ffca22;
 
-	--ion-color-warning: #ffc409;
-	--ion-color-warning-rgb: 255,196,9;
-	--ion-color-warning-contrast: #000000;
-	--ion-color-warning-contrast-rgb: 0,0,0;
-	--ion-color-warning-shade: #e0ac08;
-	--ion-color-warning-tint: #ffca22;
+  --ion-color-danger: #c5000f;
+  --ion-color-danger-rgb: 197, 0, 15;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #ad000d;
+  --ion-color-danger-tint: #cb1a27;
 
-	--ion-color-danger: #c5000f;
-	--ion-color-danger-rgb: 197,0,15;
-	--ion-color-danger-contrast: #ffffff;
-	--ion-color-danger-contrast-rgb: 255,255,255;
-	--ion-color-danger-shade: #ad000d;
-	--ion-color-danger-tint: #cb1a27;
+  --ion-color-light: #f5f3f4;
+  --ion-color-light-rgb: 245, 243, 244;
+  --ion-color-light-contrast: #000000;
+  --ion-color-light-contrast-rgb: 0, 0, 0;
+  --ion-color-light-shade: #d8d6d7;
+  --ion-color-light-tint: #f6f4f5;
 
-	--ion-color-light: #f6f8fc;
-	--ion-color-light-rgb: 246,248,252;
-	--ion-color-light-contrast: #000000;
-	--ion-color-light-contrast-rgb: 0,0,0;
-	--ion-color-light-shade: #d8dade;
-	--ion-color-light-tint: #f7f9fc;
+  --ion-color-medium: #5f5f5f;
+  --ion-color-medium-rgb: 95, 95, 95;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #545454;
+  --ion-color-medium-tint: #6f6f6f;
 
-	--ion-color-medium: #5f5f5f;
-	--ion-color-medium-rgb: 95,95,95;
-	--ion-color-medium-contrast: #ffffff;
-	--ion-color-medium-contrast-rgb: 255,255,255;
-	--ion-color-medium-shade: #545454;
-	--ion-color-medium-tint: #6f6f6f;
+  --ion-color-dark: #2f2f2f;
+  --ion-color-dark-rgb: 47, 47, 47;
+  --ion-color-dark-contrast: #ffffff;
+  --ion-color-dark-contrast-rgb: 255, 255, 255;
+  --ion-color-dark-shade: #292929;
+  --ion-color-dark-tint: #444444;
 
-	--ion-color-dark: #2f2f2f;
-	--ion-color-dark-rgb: 47,47,47;
-	--ion-color-dark-contrast: #ffffff;
-	--ion-color-dark-contrast-rgb: 255,255,255;
-	--ion-color-dark-shade: #292929;
-	--ion-color-dark-tint: #444444;
-
-	--tamanyo-titulo-1: 35px;
-	--tamanyo-titulo-2: 28px;
-	--tamanyo-titulo-3: 21px;
-	--tamanyo-titulo-4: 16px;
-	--tamanyo-parrafo: 14px;
-
+  // Escala tipogràfica (mínim 16px als títols)
+  --tamanyo-titulo-1: 35px;
+  --tamanyo-titulo-2: 28px;
+  --tamanyo-titulo-3: 21px;
+  --tamanyo-titulo-4: 16px;
+  --tamanyo-parrafo: 14px;
 
   // Tipografia (sessions 3-4)
-  // --ion-font-family: 'Inter', sans-serif;
+  --ion-font-family: 'Poppins', sans-serif;
 
   // Espaiat (sessions 3-4)
-  // --fn-space-1: 4px;
-  // --fn-space-2: 8px;
-  // --fn-space-3: 16px;
+  --fn-space-1: 4px;
+  --fn-space-2: 8px;
+  --fn-space-3: 16px;
+  --fn-space-4: 24px;
 }
-
-
 
 /**************
 ***Dark mode***
@@ -103,15 +101,15 @@
   --ion-card-background: #1c1d24;
   --ion-item-background: #181920;
 
-  // Ajuste de primary para contraste en modo oscuro
-  --ion-color-primary: #797ea8;
-  --ion-color-primary-rgb: 121, 126, 168;
+  // primary adaptat a fosc mantenint la família blava/turquesa
+  --ion-color-primary: #4ea8ca;
+  --ion-color-primary-rgb: 78, 168, 202;
   --ion-color-primary-contrast: #000000;
   --ion-color-primary-contrast-rgb: 0, 0, 0;
-  --ion-color-primary-shade: #6a6f94;
-  --ion-color-primary-tint: #878bb1;
+  --ion-color-primary-shade: #4594b2;
+  --ion-color-primary-tint: #60b1cf;
 
-  // Inversión de light y dark para evitar bloques claros o textos oscuros ilegibles
+  // Inversió de light i dark per evitar blocs clars o textos foscos il·legibles
   --ion-color-light: #1e1f26;
   --ion-color-light-rgb: 30, 31, 38;
   --ion-color-light-contrast: #f4f4f6;
@@ -126,7 +124,7 @@
   --ion-color-dark-shade: #d7d7d8;
   --ion-color-dark-tint: #f5f5f7;
 
-  // Escala de grises (steps) para bordes, separadores y detalles de Ionic
+  // Escala de grisos (steps) per a vores, separadors i detalls d'Ionic
   --ion-color-step-50: #1a1a1a;
   --ion-color-step-100: #232323;
   --ion-color-step-150: #2b2b2b;

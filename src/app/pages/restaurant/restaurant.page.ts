@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg } from '@ionic/angular';
+import { IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg, IonFab, IonFabButton } from '@ionic/angular';
 import { MenuService } from '../../services/menu.service';
 import { Restaurant } from '../../models/restaurant.model';
 import { ActivatedRoute, Router } from '@angular/router';
@@ -8,7 +8,7 @@ import { addIcons } from 'ionicons';
 import { addOutline, starOutline, timeOutline } from 'ionicons/icons';
 
 @Component({
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg],
+  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg, IonFab, IonFabButton],
   selector: 'app-restaurant',
   styleUrl: './restaurant.page.scss',
   templateUrl: './restaurant.page.html',
