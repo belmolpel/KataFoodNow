@@ -59,13 +59,14 @@ handleInput(event: Event) {
 }
 
 
-  onToggleChange(event: CustomEvent): void {
-    this.themeService.setDarkMode(Boolean(event.detail.checked));
-  }
+  onlyOpen(event: CustomEvent){
 
-
-  onlyOpen(){
-    this.restaurants = this.restaurants.filter( (r)=> r.isOpen === true );
+    if(event.detail.checked === true){
+      this.restaurants = this.restaurants.filter( (r)=> r.isOpen === true );
+    }else{
+      this.loadRestaurants();
+    }
+    
     console.log(this.restaurants)
   }
 

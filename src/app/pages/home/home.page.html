@@ -9,24 +9,26 @@
 
 <ion-content class="ion-padding">
 
-  <p> <ion-icon name="location-outline"></ion-icon> Lliurar a Carrer Major, 12 · Carlet</p>
+  <p> <ion-icon name="location-outline"></ion-icon> Lliurar a <span id="address">Carrer Major, 12 · Carlet</span></p>
 
-  <h1>Què et va de gust?</h1>
+  <h1>Què et va de gust hui?</h1>
   <ion-searchbar [debounce]="1000" (ionInput)="handleInput($event)"></ion-searchbar>
   
-
-  @for (restaurant of restaurants; track $index) {
-    <ion-chip [outline]="true">{{ restaurant.cuisine }}</ion-chip>
-  }
+  <div class="chips">
+    @for (restaurant of restaurants; track $index) {
+      <ion-chip [outline]="true">{{ restaurant.cuisine }}</ion-chip>
+    }
+  </div>
+    
 
   <div class="toggles">
   <ion-label>Només oberts</ion-label>
-    <ion-toggle (ionChange)="onlyOpen()">
+    <ion-toggle (ionChange)="onlyOpen($event)">
   </ion-toggle>
   </div>
 
   <h2>Restaurants a prop</h2>
-  <p>Total de restaurants: {{restaurants.length}}</p>
+  <p>{{restaurants.length}} restaurants</p>
 
   @if(searchQuery.length !== 0){
 
@@ -81,10 +83,6 @@
 
   
   }
-
-  <ion-label>Modo oscuro</ion-label>
-  <ion-toggle [checked]="themeService.isDarkMode()" (ionChange)="onToggleChange($event)">
-  </ion-toggle>
 
 
 </ion-content>

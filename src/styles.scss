@@ -20,5 +20,26 @@
    angular.json els carrega DESPRÉS d'aquest fitxer perquè sobreescriguen els d'Ionic. */
 ion-toolbar{
    --background: var(--ion-color-primary);
-   color: var(--ion-color-tertiary);;
+   color: var(--ion-color-tertiary);
+}
+
+h1{
+   font-size: var(--tamanyo-titulo-1);
+}
+
+h2{
+   font-size: var(--tamanyo-titulo-2);
+}
+
+h3{
+   font-size: var(--tamanyo-titulo-3);
+}
+
+h4{
+   font-size: var(--tamanyo-titulo-4);
+}
+
+p{
+   font-size: var(--tamanyo-parrafo);
+   color: var(--ion-color-medium);
 }

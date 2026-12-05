@@ -2,7 +2,7 @@
 .restaurant-card {
   width: 100%;
   margin: 0;
-  border-radius: 8px;
+  border-radius: 20px;
 }
 
 .restaurant-card img {
@@ -11,3 +11,20 @@
   object-fit: cover;
 }
 
+#address{
+  font-weight: bold;
+}
+
+.chips{
+  display: flex;
+  flex-wrap: nowrap; //Elimina el salto de línea
+  overflow-x: auto;  //Permite el desplazamieto horizontal
+  gap: 10px;
+  padding: 10px 12px;
+  scrollbar-width: none; //Elimina el scroll-bar inferior
+}
+
+.chips ion-chip{
+  flex-shrink: 0;
+  margin: 0;
+}
