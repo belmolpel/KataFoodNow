@@ -69,8 +69,8 @@ handleInput(event: Event) {
     console.log(this.restaurants)
   }
 
-  viewRestaurant(restaurantd: number): void {
-    this.router.navigate(['/restaurant', restaurantd], {
+  viewRestaurant(restaurantId: number): void {
+    this.router.navigate(['/restaurant', restaurantId], {
     });
   }
 

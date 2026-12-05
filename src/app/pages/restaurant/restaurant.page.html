@@ -23,7 +23,7 @@
     <ion-list>
         @for(dish of dishes; track $index){
         @if(dish.category === "starters"){
-        <ion-item>
+        <ion-item button (click)="viewDish(dish.id)">
             <ion-label>
                 <h5>{{dish.name}}</h5>
                 <p>{{dish.description}}</p>
@@ -53,7 +53,7 @@
     <ion-list>
         @for(dish of dishes; track $index){
         @if(dish.category === "mains"){
-        <ion-item>
+        <ion-item button (click)="viewDish(dish.id)">
             <ion-label>
                 <h5>{{dish.name}}</h5>
                 <p>{{dish.description}}</p>

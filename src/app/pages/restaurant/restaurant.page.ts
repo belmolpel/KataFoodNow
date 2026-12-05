@@ -2,7 +2,7 @@ import { Component } from '@angular/core';
 import { IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg } from '@ionic/angular';
 import { MenuService } from '../../services/menu.service';
 import { Restaurant } from '../../models/restaurant.model';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, Router } from '@angular/router';
 import { Dish } from '../../models/dish.model';
 import { addIcons } from 'ionicons';
 import { addOutline, starOutline, timeOutline } from 'ionicons/icons';
@@ -15,7 +15,7 @@ import { addOutline, starOutline, timeOutline } from 'ionicons/icons';
 })
 export class RestaurantPage {
 
-  constructor(private menuService: MenuService ,private route: ActivatedRoute){
+  constructor(private menuService: MenuService ,private route: ActivatedRoute,private router: Router){
     addIcons({addOutline,starOutline,timeOutline});
   }
 
@@ -30,6 +30,12 @@ export class RestaurantPage {
 
     this.restaurant = this.menuService.getRestaurant(this.selectedRestaurantId) as Restaurant;
     this.dishes = this.menuService.getDishes(this.selectedRestaurantId);
+  }
+
+  viewDish(dishId: number): void {
+    this.router.navigate(['/dish', dishId], {
+      queryParams: { restaurantId: this.restaurant.id }
+    });
   }
 
 }
