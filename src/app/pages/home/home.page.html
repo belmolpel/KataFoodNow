@@ -14,21 +14,7 @@
   <h1>Què et va de gust hui?</h1>
   <ion-searchbar [debounce]="1000" (ionInput)="handleInput($event)"></ion-searchbar>
   
-  <div class="chips">
-    @for (restaurant of restaurants; track $index) {
-      <ion-chip [outline]="true">{{ restaurant.cuisine }}</ion-chip>
-    }
-  </div>
-    
-
-  <div class="toggles">
-  <ion-label>Només oberts</ion-label>
-    <ion-toggle (ionChange)="onlyOpen($event)">
-  </ion-toggle>
-  </div>
-
-  <h2>Restaurants a prop</h2>
-  <p>{{restaurants.length}} restaurants</p>
+  
 
   @if(searchQuery.length !== 0){
 
@@ -45,11 +31,28 @@
   <p>No hi han restaurants amb aquest nom</p>
   }
 
-  <h2>Total de restaurants: {{results.length}}</h2>
+  <p>{{results.length}} restaurant/s</p>
 
   }@else {
 
   @if(restaurants.length !== 0){
+
+    <div class="chips">
+    @for (restaurant of restaurants; track $index) {
+      <ion-chip [outline]="true">{{ restaurant.cuisine }}</ion-chip>
+    }
+  </div>
+    
+
+  <div class="toggles">
+  <ion-label>Només oberts</ion-label>
+    <ion-toggle (ionChange)="onlyOpen($event)">
+  </ion-toggle>
+  </div>
+
+  <h2>Restaurants a prop</h2>
+  <p>{{restaurants.length}} restaurants</p>
+
     <ion-grid>
       <ion-row>
         @for (restaurant of restaurants; track $index) {
