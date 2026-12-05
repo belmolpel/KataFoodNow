@@ -23,6 +23,10 @@ ion-toolbar{
    color: var(--ion-color-tertiary);
 }
 
+ion-content{
+    --background: var(--ion-color-light);
+}
+
 h1{
    font-size: var(--tamanyo-titulo-1);
 }
@@ -42,4 +46,15 @@ h4{
 p{
    font-size: var(--tamanyo-parrafo);
    color: var(--ion-color-medium);
+}
+
+.vegetaria{
+    background-color: var(--ion-color-secondary);
+    color: var(--ion-color-secondary-contrast);
+    border-radius: 3px;
+    padding: 3px;
+}
+
+.bold{
+   font-weight: bold;
 }

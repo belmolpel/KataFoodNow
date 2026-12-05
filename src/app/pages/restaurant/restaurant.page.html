@@ -19,20 +19,20 @@
         <ion-icon name="time-outline"></ion-icon> {{restaurant.deliveryTime}} min
     </p>
 
-    <h3>Entrants</h3>
+    <h2>Entrants</h2>
     <ion-list>
         @for(dish of dishes; track $index){
         @if(dish.category === "starters"){
-        <ion-item button (click)="viewDish(dish.id)">
-            <ion-label>
-                <h5>{{dish.name}}</h5>
+        <ion-item button>
+            <ion-label button (click)="viewDish(dish.id)">
+                <h3 class="bold">{{dish.name}}</h3>
                 <p>{{dish.description}}</p>
 
 
                 @if(dish.isVegetarian){
-                <p>{{dish.price}} € <span>Vegetarià</span> </p>
+                <p ><span class="bold">{{dish.price}} € </span><span class="vegetaria">Vegetarià</span> </p>
                 }@else{
-                <p>{{dish.price}} € </p>
+                <p class="bold">{{dish.price}} € </p>
                 }
 
             </ion-label>
@@ -49,20 +49,20 @@
         }
     </ion-list>
 
-    <h3>Principals</h3>
+    <h2>Principals</h2>
     <ion-list>
         @for(dish of dishes; track $index){
         @if(dish.category === "mains"){
-        <ion-item button (click)="viewDish(dish.id)">
-            <ion-label>
-                <h5>{{dish.name}}</h5>
+        <ion-item button>
+            <ion-label button (click)="viewDish(dish.id)">
+                <h3 class="bold">{{dish.name}}</h3>
                 <p>{{dish.description}}</p>
 
 
                 @if(dish.isVegetarian){
-                <p>{{dish.price}} € <span>Vegetarià</span> </p>
+                <p><span  class="bold">{{dish.price}} € </span><span class="vegetaria">Vegetarià</span> </p>
                 }@else{
-                <p>{{dish.price}} € </p>
+                <p class="bold">{{dish.price}} € </p>
                 }
 
             </ion-label>

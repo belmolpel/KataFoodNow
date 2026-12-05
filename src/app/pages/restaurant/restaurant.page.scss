@@ -4,10 +4,6 @@ img {
   object-fit: cover;
 }
 
-ion-content{
-    --background: var(--ion-color-light);
-}
-
 ion-list{
     background: var(--ion-color-light);
 }
@@ -16,12 +12,16 @@ ion-item{
     --background: var(--ion-color-light);
 }
 
-ion-item span{
-    background-color: var(--ion-color-secondary);
-    color: var(--ion-color-secondary-contrast);
-    border-radius: 3px;
-    padding: 3px;
+ion-button{
+    --background: var(--ion-color-tertiary);
 }
+
+.bold{
+    color: black;
+    padding-right: 5px;
+}
+
+
 
 
 
