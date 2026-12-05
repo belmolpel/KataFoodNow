@@ -19,6 +19,7 @@ export class DishPage {
   selectedDishId:number=0;
   selectedRestaurant:number=0;
   restaurantName : string = '';
+  srcImage:string='';
 
 
   ngOnInit(): void {
@@ -29,6 +30,7 @@ export class DishPage {
   
       this.dish = this.menuService.getDish(this.selectedDishId) as Dish;
       this.restaurantName = this.menuService.getRestaurant(this.selectedRestaurant)?.name!;
+      this.srcImage = this.menuService.getRestaurant(this.selectedRestaurant)?.image!;
       
     }
 }

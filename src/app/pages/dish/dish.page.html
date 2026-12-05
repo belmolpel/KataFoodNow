@@ -9,10 +9,11 @@
 </ion-header>
 
 <ion-content class="ion-padding">
-    <img>
-    <h2>{{restaurantName}}</h2>
-    <h1>{{dish.name}}</h1>
-    <p>{{dish.price}}€</p>
+    <img loading="lazy" src="{{srcImage}}" alt="{{dish.name}} image">
+
+    <p>{{restaurantName}}</p>
+    <h2 class="bold">{{dish.name}}</h2>
+    <h2 id = "price" class="bold">{{dish.price}} €</h2>
     @if(dish.isVegetarian){
         <span class="vegetaria">Vegetarià</span>
     }
@@ -21,5 +22,5 @@
 
 </ion-content>
 <ion-footer>
-        <ion-button expand="block">AFEGIR AL CARRETÓ · {{dish.price}}€</ion-button>
+        <ion-button expand="block">AFEGIR AL CARRETÓ · {{dish.price}} €</ion-button>
 </ion-footer>
