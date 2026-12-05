@@ -1,52 +1,82 @@
 <ion-header>
-  <ion-toolbar>
-    <ion-buttons slot="start">
-      <ion-back-button defaultHref="/home"></ion-back-button>
-    </ion-buttons>
-    <ion-title>Inici {{restaurant.name}}</ion-title>
-  </ion-toolbar>
+    <ion-toolbar>
+        <ion-buttons slot="start">
+            <ion-back-button defaultHref="/home"></ion-back-button>
+            Inici
+        </ion-buttons>
+        <ion-title>{{restaurant.name}}</ion-title>
+    </ion-toolbar>
 </ion-header>
 
-<ion-content class="ion-padding" >
+<ion-content class="ion-padding">
 
-    <ion-img
-        src="{{restaurant.image}}"
-        alt="{{restaurant.name}} image"
-    >
-    </ion-img>
+    <img loading="lazy" src="{{restaurant.image}}" alt="{{restaurant.name}} image">
 
     <h1>{{restaurant.name}}</h1>
     <p>
-        {{restaurant.cuisine}} · 
+        {{restaurant.cuisine}} ·
         <ion-icon name="star-outline"></ion-icon> {{restaurant.rating}} ·
         <ion-icon name="time-outline"></ion-icon> {{restaurant.deliveryTime}} min
     </p>
-    
-        <h3>Entrants</h3>
-        <ion-list>
-            @for(dish of dishes; track $index){
-                <ion-item>
-                    <ion-label>
-                        <h5>{{dish.name}}</h5>
-                        <p>{{dish.description}}</p>
-                        
 
-                        @if(dish.isVegetarian){
-                            <p>{{dish.price}} € <span>Vegetarià</span> </p>
-                        }@else{
-                            <p>{{dish.price}} € </p>
-                        }
+    <h3>Entrants</h3>
+    <ion-list>
+        @for(dish of dishes; track $index){
+        @if(dish.category === "starters"){
+        <ion-item>
+            <ion-label>
+                <h5>{{dish.name}}</h5>
+                <p>{{dish.description}}</p>
 
-                    </ion-label>
 
-                    <ion-button shape="round" slot="end">
-                        <ion-icon name="add-outline"></ion-icon>
-                    </ion-button>
+                @if(dish.isVegetarian){
+                <p>{{dish.price}} € <span>Vegetarià</span> </p>
+                }@else{
+                <p>{{dish.price}} € </p>
+                }
 
-                    
-                    
-                </ion-item>
-            }
-        </ion-list>
+            </ion-label>
+
+            <ion-button shape="round" slot="end">
+                <ion-icon name="add-outline"></ion-icon>
+            </ion-button>
+
+
+
+        </ion-item>
+        }
+
+        }
+    </ion-list>
+
+    <h3>Principals</h3>
+    <ion-list>
+        @for(dish of dishes; track $index){
+        @if(dish.category === "mains"){
+        <ion-item>
+            <ion-label>
+                <h5>{{dish.name}}</h5>
+                <p>{{dish.description}}</p>
+
+
+                @if(dish.isVegetarian){
+                <p>{{dish.price}} € <span>Vegetarià</span> </p>
+                }@else{
+                <p>{{dish.price}} € </p>
+                }
+
+            </ion-label>
+
+            <ion-button shape="round" slot="end">
+                <ion-icon name="add-outline"></ion-icon>
+            </ion-button>
+
+
+
+        </ion-item>
+        }
+
+        }
+    </ion-list>
 
 </ion-content>
