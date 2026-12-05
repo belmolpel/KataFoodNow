@@ -1,0 +1,133 @@
+
+ion-content {
+  --background: var(--ion-background-color);
+  font-family: var(--ion-font-family);
+}
+
+h1 {
+  font-size: var(--tamanyo-titulo-1);
+  font-weight: 700;
+  margin-bottom: var(--fn-space-3);
+}
+
+h2 {
+  font-size: var(--tamanyo-titulo-2);
+  margin-top: var(--fn-space-4);
+  margin-bottom: var(--fn-space-3);
+}
+
+p {
+  font-size: var(--tamanyo-parrafo);
+  line-height: 1.6;
+}
+
+.introduccio {
+  margin-bottom: var(--fn-space-4);
+}
+
+// COLORS
+
+.colors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--fn-space-3);
+}
+
+.color-card {
+  padding: var(--fn-space-3);
+  border-radius: 16px;
+  min-width: 0;
+}
+
+.color-card h3 {
+  font-size: var(--tamanyo-titulo-4);
+  margin-top: 0;
+}
+
+.color-card p {
+  margin: var(--fn-space-2) 0;
+}
+
+.color-card span {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+// Cada color utiliza los tokens globals
+
+.primary {
+  background: var(--ion-color-primary);
+  color: var(--ion-color-primary-contrast);
+}
+
+.secondary {
+  background: var(--ion-color-secondary);
+  color: var(--ion-color-secondary-contrast);
+}
+
+.tertiary {
+  background: var(--ion-color-tertiary);
+  color: var(--ion-color-tertiary-contrast);
+}
+
+// TIPOGRAFIA
+
+.tipografia {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fn-space-3);
+}
+
+.tipografia h1,
+.tipografia h2,
+.tipografia h3,
+.tipografia h4 {
+  font-family: var(--ion-font-family);
+  margin: 0;
+}
+
+.tipografia h1 {
+  font-size: var(--tamanyo-titulo-1);
+}
+
+.tipografia h2 {
+  font-size: var(--tamanyo-titulo-2);
+}
+
+.tipografia h3 {
+  font-size: var(--tamanyo-titulo-3);
+}
+
+.tipografia h4 {
+  font-size: var(--tamanyo-titulo-4);
+}
+
+.tipografia p {
+  margin: var(--fn-space-1) 0 0;
+  color: var(--ion-color-medium);
+}
+
+.tipografia .text-exemple {
+  font-size: var(--tamanyo-parrafo);
+  color: var(--ion-text-color);
+}
+
+//açò és per a que se vetja millor el text
+
+.primary h3,
+.primary p,
+.primary span {
+  color: var(--ion-color-primary-contrast);
+}
+
+.secondary h3,
+.secondary p,
+.secondary span {
+  color: var(--ion-color-secondary-contrast);
+}
+
+.tertiary h3,
+.tertiary p,
+.tertiary span {
+  color: var(--ion-color-tertiary-contrast);
+}
