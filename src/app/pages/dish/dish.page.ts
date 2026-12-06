@@ -2,12 +2,12 @@ import { Component } from '@angular/core';
 import { MenuService } from '../../services/menu.service';
 import { ActivatedRoute } from '@angular/router';
 import { Dish } from '../../models/dish.model';
-import { IonHeader, IonToolbar, IonTitle, IonButtons, IonBackButton, IonContent, IonFooter, IonButton, IonImg } from '@ionic/angular';
+import { IonHeader, IonToolbar, IonTitle, IonButtons, IonBackButton, IonContent, IonFooter, IonButton } from '@ionic/angular';
 import { CurrencyPipe } from '@angular/common';
 
 
 @Component({
-  imports: [CurrencyPipe,IonHeader, IonToolbar, IonTitle, IonButtons, IonBackButton, IonContent, IonFooter, IonButton, IonImg],
+  imports: [CurrencyPipe,IonHeader, IonToolbar, IonTitle, IonButtons, IonBackButton, IonContent, IonFooter, IonButton],
   selector: 'app-dish',
   styleUrl: './dish.page.scss',
   templateUrl: './dish.page.html',
