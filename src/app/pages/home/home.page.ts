@@ -66,8 +66,6 @@ handleInput(event: Event) {
     }else{
       this.loadRestaurants();
     }
-    
-    console.log(this.restaurants)
   }
 
   viewRestaurant(restaurantId: number): void {
