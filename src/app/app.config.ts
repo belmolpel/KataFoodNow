@@ -8,6 +8,9 @@ import { provideRouter, RouteReuseStrategy, withComponentInputBinding } from '@a
 import { IonicRouteStrategy, provideIonicAngular } from '@ionic/angular';
 import { routes } from './app.routes';
 import { registerLocaleData } from '@angular/common';
+import localeCa from '@angular/common/locales/es';
+
+registerLocaleData(localeCa,'ca-ES');
 
 export const appConfig: ApplicationConfig = {
   providers: [

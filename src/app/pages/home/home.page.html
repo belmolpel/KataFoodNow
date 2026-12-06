@@ -73,7 +73,12 @@
                 {{ restaurant.deliveryTime }} min
 
                 <ion-icon name="bicycle-outline"></ion-icon>
-                {{ restaurant.deliveryFee }} €
+                {{ restaurant.deliveryFee | currency:'EUR':'symbol':'1.2-2':'ca-ES'}} 
+                <!--'symbol':'1.2-2' 
+                  El 1 indica mínimo 1 cifra en la parte entera
+                  EL .2 indica mínimo 2 decimales
+                  El -2 indica máximo 2 decimales                
+                -->
               </ion-card-content>
             </ion-card>
           </ion-col>

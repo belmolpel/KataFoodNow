@@ -13,7 +13,7 @@
 
     <p>{{restaurantName}}</p>
     <h2 class="bold">{{dish.name}}</h2>
-    <h2 id = "price" class="bold">{{dish.price}} €</h2>
+    <h2 id = "price" class="bold">{{dish.price | currency:'EUR':'symbol':'1.2-2':'ca-ES'}}</h2>
     @if(dish.isVegetarian){
         <span class="vegetaria">Vegetarià</span>
     }
@@ -22,5 +22,5 @@
 
 </ion-content>
 <ion-footer>
-        <ion-button expand="block">AFEGIR AL CARRETÓ · {{dish.price}} €</ion-button>
+        <ion-button expand="block">AFEGIR AL CARRETÓ · {{dish.price | currency:'EUR':'symbol':'1.2-2':'ca-ES'}}</ion-button>
 </ion-footer>

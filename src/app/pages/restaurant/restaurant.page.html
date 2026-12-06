@@ -30,9 +30,9 @@
 
 
                 @if(dish.isVegetarian){
-                <p ><span class="bold">{{dish.price}} € </span><span class="vegetaria">Vegetarià</span> </p>
+                <p ><span class="bold">{{ dish.price | currency:'EUR':'symbol':'1.2-2':'ca-ES'}}</span><span class="vegetaria">Vegetarià</span> </p>
                 }@else{
-                <p class="bold">{{dish.price}} € </p>
+                <p class="bold">{{dish.price| currency:'EUR':'symbol':'1.2-2':'ca-ES'}}</p>
                 }
 
             </ion-label>
@@ -60,9 +60,9 @@
 
 
                 @if(dish.isVegetarian){
-                <p><span  class="bold">{{dish.price}} € </span><span class="vegetaria">Vegetarià</span> </p>
+                <p><span  class="bold">{{dish.price | currency:'EUR':'symbol':'1.2-2':'ca-ES'}}</span><span class="vegetaria">Vegetarià</span> </p>
                 }@else{
-                <p class="bold">{{dish.price}} € </p>
+                <p class="bold">{{dish.price | currency:'EUR':'symbol':'1.2-2':'ca-ES'}}</p>
                 }
 
             </ion-label>

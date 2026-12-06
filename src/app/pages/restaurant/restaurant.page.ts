@@ -6,9 +6,10 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { Dish } from '../../models/dish.model';
 import { addIcons } from 'ionicons';
 import { addOutline, starOutline, timeOutline } from 'ionicons/icons';
+import { CurrencyPipe } from '@angular/common';
 
 @Component({
-  imports: [IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg, IonFab, IonFabButton],
+  imports: [CurrencyPipe,IonHeader, IonToolbar, IonTitle, IonContent, IonButtons, IonBackButton, IonItem, IonList, IonLabel, IonButton, IonIcon, IonImg, IonFab, IonFabButton],
   selector: 'app-restaurant',
   styleUrl: './restaurant.page.scss',
   templateUrl: './restaurant.page.html',
