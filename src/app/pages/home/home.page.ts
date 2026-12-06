@@ -3,7 +3,6 @@ import { IonHeader, IonToolbar, IonTitle, IonContent, IonItem, IonList, IonSearc
 import { MenuService } from '../../services/menu.service';
 import { Restaurant } from '../../models/restaurant.model';
 import { FormsModule } from '@angular/forms';
-import { ThemeService } from '../../services/theme.service';
 import { bicycleOutline, locateOutline, locationOutline, starOutline, timeOutline } from 'ionicons/icons';
 import { addIcons } from 'ionicons';
 import { Router } from '@angular/router';
@@ -28,7 +27,7 @@ import { Router } from '@angular/router';
 })
 export class HomePage{
 
-  constructor(private menuService: MenuService, private readonly themeService:ThemeService,private router: Router) {
+  constructor(private menuService: MenuService,private router: Router) {
 
   addIcons({starOutline, timeOutline, bicycleOutline,locationOutline})
   
